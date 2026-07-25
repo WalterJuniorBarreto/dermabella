@@ -23,7 +23,7 @@ public class AutomaticExpirationTask {
     @Scheduled(cron = "0 0 0 * * ?")
     @Transactional
     public void deductExpiredProducts() {
-        log.info("👻 Iniciando revisión automática de vencimientos a medianoche...");
+        log.info("Iniciando revisión automática de vencimientos a medianoche...");
 
         List<ProductBatch> expiredBatches = batchRepository.findExpiredBatches();
 
